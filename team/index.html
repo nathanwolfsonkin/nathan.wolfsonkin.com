@@ -43,22 +43,22 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>5-Bar Linkage Dynamic Simulation | Nathan Wolf-Sonkin</title>
+<title>Team | Lab Website Template</title>
 
 <link rel="icon" href="/images/icon.png">
 
-<meta name="title" content="5-Bar Linkage Dynamic Simulation">
-<meta name="description" content="">
+<meta name="title" content="Team">
+<meta name="description" content="by the Greene Lab. An easy-to-use, flexible website template for labs, with automatic citations, GitHub tag imports, pre-built components, and more.">
 
-<meta property="og:title" content="5-Bar Linkage Dynamic Simulation">
-<meta property="og:site_title" content="Nathan Wolf-Sonkin">
-<meta property="og:description" content="">
+<meta property="og:title" content="Team">
+<meta property="og:site_title" content="Lab Website Template">
+<meta property="og:description" content="by the Greene Lab. An easy-to-use, flexible website template for labs, with automatic citations, GitHub tag imports, pre-built components, and more.">
 <meta property="og:url" content="https://nathan.wolfsonkin.com">
 <meta property="og:image" content="/images/share.jpg">
 <meta property="og:locale" content="en_US">
 
-<meta property="twitter:title" content="5-Bar Linkage Dynamic Simulation">
-<meta property="twitter:description" content="">
+<meta property="twitter:title" content="Team">
+<meta property="twitter:description" content="by the Greene Lab. An easy-to-use, flexible website template for labs, with automatic citations, GitHub tag imports, pre-built components, and more.">
 <meta property="twitter:url" content="https://nathan.wolfsonkin.com">
 <meta property="twitter:card" content="summary_large_image">
 <meta property="twitter:image" content="/images/share.jpg">
@@ -73,9 +73,9 @@
     
       "@type": "WebSite",
     
-    "name": "5-Bar Linkage Dynamic Simulation",
-    "description": "",
-    "headline": "5-Bar Linkage Dynamic Simulation",
+    "name": "Team",
+    "description": "by the Greene Lab. An easy-to-use, flexible website template for labs, with automatic citations, GitHub tag imports, pre-built components, and more.",
+    "headline": "Team",
     "publisher": {
       "@type": "Organization",
       "logo": { "@type": "ImageObject", "url": "/images/icon.png" }
@@ -286,6 +286,60 @@
     <link href="/_styles/util.css" rel="stylesheet">
   
 
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
 
 <!-- include all css in styles folder -->
 
@@ -314,7 +368,6 @@
   <script src="/_scripts/tooltip.js"></script>
 
 
-<script>MathJax={"tex":{"inlineMath":[["$","$"],["\\(","\\)"]],"displayMath":[["$$","$$"],["\\[","\\]"]]},"svg":{"fontCache":"global"}}</script><script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script><script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 </head>
 
   <body>
@@ -331,15 +384,74 @@
     
       <span class="logo">
         
-          <img src="/images/logo.png" alt="logo">
+          <svg xmlns="http://www.w3.org/2000/svg" viewbox="-40 -60 80 100">
+  <style>
+    .bubble {
+      animation: float 2s ease-out both infinite var(--delay);
+    }
+    @keyframes float {
+      0% {
+        opacity: 0;
+      }
+      50% {
+        transform: translateY(0);
+        opacity: 0;
+      }
+      75% {
+        opacity: 1;
+      }
+      100% {
+        opacity: 0;
+        transform: translateY(-40px);
+      }
+    }
+  </style>
+  <g fill="currentColor" opacity="0.5">
+    <circle class="bubble" cx="0" cy="-10" r="3" style="--delay: 0.1s"></circle>
+    <circle class="bubble" cx="0" cy="-10" r="3" style="--delay: 0.4s"></circle>
+    <circle class="bubble" cx="0" cy="-10" r="3" style="--delay: 1.1s"></circle>
+  </g>
+  <path fill="#38bdf8" d="
+      M 0 -22.5
+      L -19.5 -11.25
+      L -19.5 11.25
+      L 0 22.5
+      L 19.5 11.25
+      L 19.5 -11.25
+      z
+    "></path>
+  <path fill="#bae6fd" d="
+      M 0 -22.5
+      L -19.5 -11.25
+      L 0 0
+      L 19.5 -11.25
+      z
+    "></path>
+  <path fill="none" stroke="currentColor" stroke-width="5" d="
+      M -18 -53
+      L -10 -53
+      L -10 -29.2
+      L -30.3 -17.5
+      L -30.3 17.5
+      L 0 35
+      L 30.3 17.5
+      L 30.3 -17.5
+      L 10 -29.2
+      L 10 -53
+      L 18 -53
+    "></path>
+</svg>
+
         
       </span>
     
     
-      <span class="title-text">
+      <span class="title-text" data-tooltip="Home">
         
-          <span class="title">Nathan Wolf-Sonkin</span>
+          <span class="title">Lab Website Template</span>
         
+        
+          <span class="subtitle">by the Greene Lab</span>
         
       </span>
     
@@ -349,48 +461,35 @@
 
   <nav>
     
-
     
-        
       
-
-      <!-- Normal page nav item -->
-      <a href="/research/" data-tooltip="">
-        Research
-      </a>
-
-    
-        
+        <a href="/research/" data-tooltip="Published works">
+          Research
+        </a>
       
-
-      <!-- Normal page nav item -->
-      <a href="/projects/" data-tooltip="">
-        Projects
-      </a>
-
     
-        
       
-
-      <!-- Normal page nav item -->
-      <a href="/blog/" data-tooltip="">
-        Blog
-      </a>
-
-    
-        
-          <a href="/resume.pdf" target="_blank" rel="noopener noreferrer">
-            Resume
-          </a>
-        
+        <a href="/projects/" data-tooltip="Software, datasets, and more">
+          Projects
+        </a>
       
-
-      <!-- Normal page nav item -->
-      <a href="/contact/" data-tooltip="">
-        Contact
-      </a>
-
     
+      
+        <a href="/team/" data-tooltip="About our team">
+          Team
+        </a>
+      
+    
+      
+        <a href="/blog/" data-tooltip="Musings and miscellany">
+          Blog
+        </a>
+      
+    
+      
+        <a href="/contact/" data-tooltip="Email, address, and location">
+          Contact
+        </a>
       
     
   </nav>
@@ -413,37 +512,13 @@
   
   
 
-  <section class="background" data-size="1">
-    <!--
-  <background></background>
-  <dark></dark>
-  <size>1</size>
--->
+  <section class="background" data-size="page">
+    <h1 id="team">
+<i class="icon fa-solid fa-users"></i>Team</h1>
 
-
-<h1 class="center">5-Bar Linkage Dynamic Simulation</h1>
-<div class="center" style="margin-top: 1rem; margin-bottom: 2rem;">
-    
-    <div style="font-weight: 600; margin-bottom: 0.5rem;">
-      Tools &amp; Technologies
-    </div>
-
-    <div style="
-      display: inline-flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 0.5rem;
-    "><span style="
-          padding: 0.4rem 0.8rem;
-          border-radius: 999px;
-          background: rgba(0,0,0,0.08);
-          font-size: 0.9rem;
-          white-space: nowrap;
-        ">
-          MATLAB
-        </span></div>
-
-  </div>
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis
+nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
   </section>
 
   
@@ -457,88 +532,144 @@
   <size></size>
 -->
 
+<div class="portrait-wrapper">
+  <a href="/members/jane-smith.html" class="portrait" data-style="" aria-label="Jane Smith">
+    
+      <i class="icon fa-solid fa-microscope"></i>
+    
 
+    <img src="/images/photo.jpg" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
+
+    
+      <span class="portrait-name">
+        Jane Smith
+      </span>
+    
+
+    
+      <span class="portrait-description">
+        Principal Investigator
+      </span>
+    
+
+    
+      <span class="portrait-affiliation">
+        University of Colorado
+      </span>
+    
+  </a>
+</div>
+
+<div class="portrait-wrapper">
+  <a href="/members/john-doe.html" class="portrait" data-style="" aria-label="John Doe">
+    
+      <i class="icon fa-solid fa-graduation-cap"></i>
+    
+
+    <img src="/images/photo.jpg" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
+
+    
+      <span class="portrait-name">
+        John Doe
+      </span>
+    
+
+    
+      <span class="portrait-description">
+        PhD Student
+      </span>
+    
+
+    
+  </a>
+</div>
+
+<div class="portrait-wrapper">
+  <a href="/members/sarah-johnson.html" class="portrait" data-style="" aria-label="Sarah Johnson">
+    
+      <i class="icon fa-solid fa-code"></i>
+    
+
+    <img src="/images/photo.jpg" class="portrait-image" alt="member portrait" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
+
+    
+      <span class="portrait-name">
+        Sarah Johnson
+      </span>
+    
+
+    
+      <span class="portrait-description">
+        Lead Programmer
+      </span>
+    
+
+    
+  </a>
+</div>
+  </section>
+
+  
+  
+  
+
+  <section class="background" data-size="2" data-dark="true" style="--image: url('/images/background.jpg')">
+    <!--
+  <background>images/background.jpg</background>
+  <dark>true</dark>
+  <size>2</size>
+-->
+
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis
+nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+  </section>
+
+  
+  
+  
+
+  <section class="background" data-size="page">
+    <!--
+  <background></background>
+  <dark></dark>
+  <size></size>
+-->
+
+<div class="grid" data-style="square">
+  
 <figure class="figure">
   <a class="figure-image" aria-label="figure link">
-    <img src="/images/personal/fivebar/torqueFiveBarAnimation.gif" style="
-        width: 40%;
+    <img src="/images/photo.jpg" style="
+        width: auto;
         max-height: unset;
       " alt="figure image" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
   </a>
   
 </figure>
 
-<p>The equations of motion were derived using an extension of the projection-based derivation of the equations of motion outline <a href="https://asmedigitalcollection.asme.org/IMECE/proceedings-abstract/IMECE2021/85659/V009T09A005/1132989" target="_blank">here</a>. The basic method in the paper is as follows. Suppose that the equations of motion for a kinematically connected rigid mody can be written as.</p>
-
-<p>$$M\ddot{X}+DM\dot{X}=G+G^{c}$$</p>
-
-<p>Where $M$ is a diagonal matrix containing inertial values for each element the states, $X$ is the state vector, $D$ is a matrix containing centrifugal terms for each state element, $G$ is a vector containing the applied external forces, and $G^c$ is a vector containing the constraint forces due to kinematic constraints. Note that all values except for the constraint forces can be derived using only knowledge of the physical parameters of each rigid body.</p>
-
-<p>Recognizing the relationship between the jacobian, $B$, and the applied independent coordinates vector, $q$</p>
-
-<p>$$\dot{X} = B\dot{q}$$</p>
-
-<p>We can then take the equations of motion and write them in terms of $q$</p>
-
-<p>$$M(B\ddot{q} + \dot{B}\dot{q}) + DMB\dot{q} = G + G^c$$</p>
-
-<p>The difficulty here is that the constraint forces are unknown. The method of projections solves this by multiplying the equations of motion by the transpose of the jacobian. This projects the constraint forces down to the zero vector. This is because, by definition, constraint forces cannot do work since they act orthogonally to the direction of motion. Therefore out equations of motion become</p>
-
-<p>$$B^TMB\ddot{q} + (B^TM\dot{B}+B^TDMB)\dot{q} = B^TG$$</p>
-
-<p>Now consider the five bar linkage:</p>
-
 <figure class="figure">
   <a class="figure-image" aria-label="figure link">
-    <img src="/images/personal/fivebar/kinematic_diagram.png" style="
-        width: 70%;
+    <img src="/images/photo.jpg" style="
+        width: auto;
         max-height: unset;
       " alt="figure image" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
   </a>
   
 </figure>
 
-<p>As with any problem, we must first define the state vector:</p>
-
-<p>$$X = \begin{bmatrix} X_1 \\ X_2 \\ X_3 \\ X_4 \end{bmatrix}$$</p>
-
-<p>Where</p>
-
-<p>$$X_i = \begin{bmatrix} x_i \\ y_i \\ \theta_i \end{bmatrix}$$</p>
-
-<p>Here, $x_i$ and $y_i$ represent the x and y position of the center of mass with respect to the origin. $\theta_i$ represent the angle of the bar with respect to the horizontal (equivilant to $q_i$).</p>
-
-<p>In order to apply method of projections to derive the dynamics of the five bar linkage, we must first recognize that while there are four angles, there are only two independent coordinates. This can be verified using Grübler’s formula for computation of degrees of freedom. Since $L_5$ is the ground link in this case, we know that $q_1$ and $q_2$ can be used to fully define $q_3$ and $q_4$. Put more simply</p>
-
-<p>$$q_3(q_1, q_2), q_4(q_1, q_2)$$</p>
-
-<p>And our independent coordinates vector becomes:</p>
-
-<p>$$q = \begin{bmatrix} q_1 \\ q_2 \end{bmatrix}$$</p>
-
-<p>Then we can define the following submatricies:</p>
-
-<p>$$\dot{X}_1 = B_1\dot{q}$$ $$\dot{X}_2 = B_2\dot{q}$$ $$ \dot{X}_3 = B_3\dot{q}$$ $$ \dot{X}_4 = B_4\dot{q} $$</p>
-
-<p>The full jacobian can be written as a 12 x 2 matrix as such:</p>
-
-<p>$$B = \begin{bmatrix} B_1 \\ B_2 \\ B_3 \\ B_4 \end{bmatrix}$$</p>
-
-<p>With the jacobian defined, we can then compute the equations of motion for the as described above:</p>
-
-<p>$$B^TMB\ddot{q} + (B^TM\dot{B}+B^TDMB)\dot{q} = B^TG$$</p>
-
-<p>The actual implementation of this derivation was done symbolically in MATLAB. It required about 15 minutes running on 2019 Intel I7 processor. The derived equations of motion were stored in a separate file and simulations were conducted separatley. To validate the derivation, energy fluctuations were monitored under zero input, zero friction conditions. The figure below shoes that the total energy remained constant. This gives credence to the idea that the implementation was correct.</p>
-
 <figure class="figure">
   <a class="figure-image" aria-label="figure link">
-    <img src="/images/personal/fivebar/energy_conserved.png" style="
-        width: 70%;
+    <img src="/images/photo.jpg" style="
+        width: auto;
         max-height: unset;
       " alt="figure image" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
   </a>
   
 </figure>
+
+
+</div>
   </section>
 
 
@@ -562,7 +693,7 @@
 
 
   <div class="button-wrapper">
-    <a class="button" href="mailto:nathanwolfsonkin@gmail.com" target="_blank" rel="noopener noreferrer" data-tooltip="Email" data-style="bare" aria-label="Email">
+    <a class="button" href="mailto:contact@your-lab.com" data-tooltip="Email" data-style="bare" aria-label="Email">
       <i class="icon fa-solid fa-envelope"></i>
       
     </a>
@@ -577,8 +708,8 @@
 
 
   <div class="button-wrapper">
-    <a class="button" href="https://www.linkedin.com/in/nathan-wolf-sonkin" target="_blank" rel="noopener noreferrer" data-tooltip="LinkedIn" data-style="bare" aria-label="LinkedIn">
-      <i class="icon fa-brands fa-linkedin"></i>
+    <a class="button" href="https://orcid.org/0000-0001-8713-9213" data-tooltip="ORCID" data-style="bare" aria-label="ORCID">
+      <i class="icon fa-brands fa-orcid"></i>
       
     </a>
   </div>
@@ -592,8 +723,53 @@
 
 
   <div class="button-wrapper">
-    <a class="button" href="https://scholar.google.com/citations?user=XIwHqR8AAAAJ" target="_blank" rel="noopener noreferrer" data-tooltip="Google Scholar" data-style="bare" aria-label="Google Scholar">
+    <a class="button" href="https://scholar.google.com/citations?user=ETJoidYAAAAJ" data-tooltip="Google Scholar" data-style="bare" aria-label="Google Scholar">
       <i class="icon fa-brands fa-google"></i>
+      
+    </a>
+  </div>
+
+
+    
+      
+      
+      
+
+
+
+  <div class="button-wrapper">
+    <a class="button" href="https://github.com/your-lab" data-tooltip="GitHub" data-style="bare" aria-label="GitHub">
+      <i class="icon fa-brands fa-github"></i>
+      
+    </a>
+  </div>
+
+
+    
+      
+      
+      
+
+
+
+  <div class="button-wrapper">
+    <a class="button" href="https://twitter.com/YourLabHandle" data-tooltip="Twitter" data-style="bare" aria-label="Twitter">
+      <i class="icon fa-brands fa-twitter"></i>
+      
+    </a>
+  </div>
+
+
+    
+      
+      
+      
+
+
+
+  <div class="button-wrapper">
+    <a class="button" href="https://youtube.com/YourLabChannel" data-tooltip="YouTube" data-style="bare" aria-label="YouTube">
+      <i class="icon fa-brands fa-youtube"></i>
       
     </a>
   </div>
@@ -602,13 +778,16 @@
     
   </div>
 
-  <!-- <input
-    type="checkbox"
-    class="dark-toggle"
-    data-tooltip="Dark mode"
-    aria-label="toggle dark mode"
-    oninput="onDarkToggleChange(event)"
-  > -->
+  <div>
+    © 2026
+    Lab Website Template
+      |   Built with
+    <a href="https://github.com/greenelab/lab-website-template">
+      Lab Website Template
+    </a>
+  </div>
+
+  <input type="checkbox" class="dark-toggle" data-tooltip="Dark mode" aria-label="toggle dark mode" oninput="onDarkToggleChange(event)">
 </footer>
 
   </body>
